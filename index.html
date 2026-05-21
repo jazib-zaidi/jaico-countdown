@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Jaico Countdown</title>
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <div class="page-shell">
+      <div class="floaters" aria-hidden="true">
+        <span>🐼</span>
+        <span>💌</span>
+        <span>✈️</span>
+        <span>💙</span>
+        <span>🌈</span>
+        <span>✨</span>
+      </div>
+
+      <main class="app-card">
+        <section class="hero">
+          <p class="eyebrow">Delhi to Lucknow Heart Mission</p>
+          <h1>Jaico Countdown</h1>
+          <p class="subtitle">
+            Saturday, 23 May 2026 at 11:00 AM is officially reserved for smiles,
+            teasing, and one very happy landing.
+          </p>
+
+          <div class="hero-badges">
+            <span>23 May 2026</span>
+            <span>11:00 AM</span>
+            <span>Delhi to Lucknow</span>
+          </div>
+
+          <article class="profile-spotlight">
+            <div class="profile-pair">
+              <figure class="profile-figure">
+                <img
+                  class="profile-avatar"
+                  src="./profile.png?v=2"
+                  alt="Your profile illustration"
+                />
+                <figcaption>You</figcaption>
+              </figure>
+
+              <div class="pair-badge" aria-hidden="true">💙</div>
+
+              <figure class="profile-figure">
+                <img
+                  class="profile-avatar"
+                  src="./her.png?v=2"
+                  alt="Her profile illustration"
+                />
+                <figcaption>Her</figcaption>
+              </figure>
+            </div>
+
+            <div class="profile-copy">
+              <h2>Two Cute Faces, One Saturday Plan</h2>
+              <p>
+                Current condition: acting normal in public, internally planning
+                smiles, memes, and one very memorable Saturday.
+              </p>
+            </div>
+          </article>
+
+          <div class="hero-panels">
+            <article class="mascot-card panda-card">
+              <div class="emoji-badge">🐼</div>
+              <h2>Panda Patience</h2>
+              <p>
+                Calm outside, full chaos inside. Hug demand is increasing every
+                minute.
+              </p>
+            </article>
+
+            <article class="mascot-card jaico-card">
+              <div class="emoji-badge">🔵</div>
+              <h2>Jaico Mode</h2>
+              <p>
+                Gadget status: heart racing, jokes loading, cuteness level fully
+                unlocked.
+              </p>
+            </article>
+          </div>
+        </section>
+
+        <section class="countdown-panel">
+          <div class="panel-header">
+            <div>
+              <p class="label">Time left until meetup</p>
+              <h2>Touchdown to Together-Time</h2>
+            </div>
+            <div class="route-pill">DEL ✈ LKO</div>
+          </div>
+
+          <div class="countdown-grid" aria-live="polite">
+            <div class="time-box">
+              <span id="days" class="value">00</span>
+              <span class="unit">Days</span>
+            </div>
+            <div class="time-box">
+              <span id="hours" class="value">00</span>
+              <span class="unit">Hours</span>
+            </div>
+            <div class="time-box">
+              <span id="minutes" class="value">00</span>
+              <span class="unit">Minutes</span>
+            </div>
+            <div class="time-box">
+              <span id="seconds" class="value">00</span>
+              <span class="unit">Seconds</span>
+            </div>
+          </div>
+
+          <p id="status-line" class="status-line">
+            Packing butterflies, boarding feelings, and landing straight into a
+            cute memory.
+          </p>
+        </section>
+
+        <section class="fun-zone">
+          <article class="speech-card">
+            <p class="label">Today’s silly update</p>
+            <p id="message-box" class="message-box">
+              Panda report: cuddle quota is now dangerously close to overflow.
+            </p>
+            <button id="shuffle-btn" class="shuffle-btn" type="button">
+              Another funny line
+            </button>
+          </article>
+
+          <article class="checklist-card">
+            <p class="label">Magic Pocket Plan</p>
+            <ul>
+              <li>Anywhere Door wish: directly from airport to her smile</li>
+              <li>Look cute without even trying</li>
+              <li>Reach Lucknow safely from Delhi</li>
+              <li>Tease like a tiny Shinchan-level menace</li>
+              <li>Create one story worth replaying forever</li>
+            </ul>
+          </article>
+        </section>
+
+        <section class="meme-section">
+          <div class="panel-header">
+            <div>
+              <p class="label">Meme Gallery</p>
+              <h2>Emergency Mood Support Zone</h2>
+            </div>
+            <div class="route-pill">LOL MODE</div>
+          </div>
+
+          <div class="carousel-shell">
+            <button
+              id="meme-prev"
+              class="carousel-btn carousel-btn-left"
+              type="button"
+              aria-label="Previous meme"
+            >
+              ‹
+            </button>
+
+            <div id="meme-viewport" class="carousel-viewport">
+              <div id="meme-track" class="carousel-track"></div>
+            </div>
+
+            <button
+              id="meme-next"
+              class="carousel-btn carousel-btn-right"
+              type="button"
+              aria-label="Next meme"
+            >
+              ›
+            </button>
+          </div>
+
+          <div class="carousel-footer">
+            <p id="meme-caption" class="carousel-caption">
+              Loading peak nonsense...
+            </p>
+            <div id="meme-dots" class="carousel-dots" aria-label="Meme slides"></div>
+          </div>
+        </section>
+
+        <section class="vibe-meter">
+          <div class="meter-copy">
+            <p class="label">Excitement Meter</p>
+            <h2>Official Jaico Vibes Scanner</h2>
+            <p>
+              This meter is scientifically inaccurate and emotionally perfect.
+            </p>
+          </div>
+
+          <div class="meter-stack">
+            <div class="meter-row">
+              <span>Panda calmness</span>
+              <div class="meter-track"><div class="meter-fill fill-panda"></div></div>
+            </div>
+            <div class="meter-row">
+              <span>Shinchan mischief</span>
+              <div class="meter-track"><div class="meter-fill fill-shinchan"></div></div>
+            </div>
+            <div class="meter-row">
+              <span>Meeting excitement</span>
+              <div class="meter-track"><div class="meter-fill fill-meetup"></div></div>
+            </div>
+          </div>
+        </section>
+      </main>
+    </div>
+
+    <script src="./script.js"></script>
+  </body>
+</html>
